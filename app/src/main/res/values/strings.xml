@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">AI Video Studio</string>
+    <string name="studio_subtitle">V3 Ultimate AI Video Generator</string>
+    <string name="demo_mode_badge">Mode Demo Lokal</string>
+    <string name="firebase_notice">Fitur AI generatif berjalan dalam Mode Demo. Hubungkan Firebase AI Logic untuk generasi cloud Gemini langsung.</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_create">Studio AI</string>
+    <string name="nav_editor">Editor</string>
+    <string name="nav_gallery">Galeri</string>
+    <string name="nav_projects">Proyek</string>
+    <string name="nav_settings">Setelan</string>
+</resources>

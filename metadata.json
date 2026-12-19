@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Studio",
+  "description": "Platform studio video AI untuk mengubah teks, gambar, dan cerita menjadi video sinematik, animasi 3D, narasi suara, subtitle, dan editor timeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
